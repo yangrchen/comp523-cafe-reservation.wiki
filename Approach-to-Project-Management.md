@@ -15,6 +15,10 @@ Github Projects distinguishes itself from other project management systems in th
 The team will take a loose Agile development approach to the current project. At the start of every sprint period, each member will develop a set of issues that will go in the **To Do** section to be discussed prior to development. Once issues are blocked out, team members will discuss prioritization, blockers and assignment of issues which are all relayed in Github itself. 
 
 During the sprint period, each project member will be able to consult the Github Project board for any tasks in the following sections: 
-+ To Do
-+ In Progress
-+ In Review
++ **To Do**: Any tasks created by project members that have not yet been assigned during a sprint period
++ **In Progress**: Any tasks which have been assigned to project members that are being developed and have not yet had a review created for
++ **Review In Progress**: Any tasks which have had a pull request or review applied to it
++ **Review Approved**: Any tasks with a set of pull requests that have been approved by reviewers
++ **Done**: Any tasks which have no other blockers, merge conflicts, in-progress reviews, or dependencies attached and whose tasks have been fully developed
+
+Since Github Projects allows for assignment of members to tasks, all project members will be able to view their own or other members' tasks which have been assigned to them. This includes tasks which have been moved to **Done** or are archived otherwise.
