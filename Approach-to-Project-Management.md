@@ -22,3 +22,5 @@ During the sprint period, each project member will be able to consult the Github
 + **Done**: Any tasks which have no other blockers, merge conflicts, in-progress reviews, or dependencies attached and whose tasks have been fully developed
 
 Since Github Projects allows for assignment of members to tasks, all project members will be able to view their own or other members' tasks which have been assigned to them. This includes tasks which have been moved to **Done** or are archived otherwise.
+
+Issues which are ultimately left uncompleted by the end of a sprint period that are in **To Do** will act as a lagging indicator for the project's progress. This will require that project members meet to discuss how to reevaluate an issue's priority or resolve the issue completely with the client's feedback.
