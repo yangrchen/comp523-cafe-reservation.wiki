@@ -21,10 +21,10 @@ The team will take a loose Agile development approach to the current project. At
 During the sprint period, each project member will be able to consult the Github Project board for any tasks in the following sections: 
 + **To Do**: Any tasks created by project members that have not yet been assigned during a sprint period
 + **In Progress**: Any tasks which have been assigned to project members that are being developed and have not yet had a review created for
-+ **Review In Progress**: Any tasks which have had a pull request or review applied to it
++ **Review In Progress**: Any tasks which have had a pull request or review applied to it/are waiting for client review
 + **Review Approved**: Any tasks with a set of pull requests that have been approved by reviewers
 + **Done**: Any tasks which have no other blockers, merge conflicts, in-progress reviews, or dependencies attached and whose tasks have been fully developed
 
-Since Github Projects allows for assignment of members to tasks, all project members will be able to view their own or other members' tasks which have been assigned to them. This includes tasks which have been moved to **Done** or are archived otherwise.
+Since Github Projects allows for assignment of members to tasks, all project members will be able to view their own or other members' tasks which have been assigned to them. This includes tasks which have been moved to **Done** or are archived otherwise. 
 
 Issues which are ultimately left uncompleted by the end of a sprint period that are in **To Do** will act as a lagging indicator for the project's progress. This will require that project members meet to discuss how to reevaluate an issue's priority or resolve the issue completely with the client's feedback.
