@@ -4,12 +4,16 @@ The Github Project board is laid out in a kanban-style fashion to relay the prog
 
 Github Projects distinguishes itself from other project management systems in that it can be automatically integrated with an active Github repository. New issues created by developers are directly linked to cards that appear on the project board. Several options also give project managers the freedom to decide the extent and way that issues and tasks are automated in Github Projects.
 
-## Benefits of Github Projects
+## Benefits to Github Projects
 
 + Automation of updates to project board
 + Low cost
++ Ease of delegation between assigning tasks
++ Project directory and board and in same interface
++ Top down view of all the tasks
++ Clear deadlines on the project
++ Segmentation of tasks
 
-## Drawbacks of Github Projects
 
 ## Approach to Project Management
 The team will take a loose Agile development approach to the current project. At the start of every sprint period, each member will develop a set of issues that will go in the **To Do** section to be discussed prior to development. Once issues are blocked out, team members will discuss prioritization, blockers and assignment of issues which are all relayed in Github itself. 
